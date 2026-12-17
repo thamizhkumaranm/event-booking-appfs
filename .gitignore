@@ -1,0 +1,7 @@
+backend/.env
+backend/node_modules/
+backend/gitignore
+frontend/node_modules/
+frontend/dist/
+.yuvabe-project.json
+
